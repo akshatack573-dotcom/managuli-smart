@@ -1,0 +1,1 @@
+# managuli-smart
